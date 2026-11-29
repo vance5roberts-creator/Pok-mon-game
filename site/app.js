@@ -139,10 +139,17 @@
       '<div class="t-body"><div class="t-name">' + p[2] + '</div><div class="t-meta"><span class="price">' + p[3] + '</span><span class="go">Buy →</span></div></div></a>';
   }).join("");
 
-  /* ---------- newsletter (not connected to an email service yet) ---------- */
+  /* ---------- newsletter: hand off to the Substack subscribe page ---------- */
   $("form").addEventListener("submit", function (e) {
     e.preventDefault();
-    $("msg").textContent = "Email signup is not connected yet. Please check back soon.";
+    var base = (CFG.newsletterUrl || "").replace(/\/+$/, "");
+    var email = $("email").value.trim();
+    if (!/^https:\/\//.test(base)) {
+      $("msg").textContent = "Email signup is not connected yet. Please check back soon.";
+      return;
+    }
+    $("msg").textContent = "Taking you to Substack to confirm your email.";
+    window.location.href = base + "/subscribe?email=" + encodeURIComponent(email);
   });
 
   /* ---------- boot ---------- */
