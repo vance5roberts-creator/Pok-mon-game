@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TattedTrading | Market-inspired streetwear</title>
+<meta name="description" content="Tees, hoodies and caps for traders who wear their conviction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@1&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="tape">
+  <div class="tape-row">
+    <div class="tape-flag" id="tapeFlag">Loading</div>
+    <div class="tape-scroll"><div class="tape-track" id="tape"></div></div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">TATTEDTRADING</a>
+    <nav>
+      <a href="#collections">Collections</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="https://customartnclothes.printify.me" target="_blank" rel="noopener">Open store</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><i></i><span>Spring 2026 collection</span></div>
+      <h1>DRESSED FOR<em>the open</em><u>BELL.</u></h1>
+      <p class="lede">Streetwear for traders who live in the market. Tees, hoodies and caps with bullish fits and bearish drip.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="https://customartnclothes.printify.me" target="_blank" rel="noopener">Shop now</a>
+        <a class="btn ghost" href="#collections">View collections</a>
+      </div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-head">
+        <div><div class="label" id="idxLabel">S&amp;P 500 (SPY), 60 sessions</div><div class="big"><span id="idxVal">--</span><small id="idxChg"></small></div></div>
+        <div class="label" style="text-align:right">Daily close</div>
+      </div>
+      <svg id="idxChart" viewBox="0 0 520 260" role="img" aria-label="Line chart of SPY daily closes over the last 60 sessions"></svg>
+      <div class="chart-foot">
+        <div><span class="label">High</span><b id="idxHi">--</b></div>
+        <div><span class="label">Low</span><b id="idxLo">--</b></div>
+        <div><span class="label">Sessions</span><b id="idxN">--</b></div>
+      </div>
+      <div class="note" id="idxNote">Loading daily closes.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="collections">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label">Shop by type</div><h2>Collections</h2></div>
+      <a href="https://customartnclothes.printify.me" target="_blank" rel="noopener">View all</a>
+    </div>
+    <div class="book">
+      <a class="book-row" href="https://customartnclothes.printify.me" target="_blank" rel="noopener">
+        <span class="book-sym">TEE</span>
+        <span class="book-name">Graphic Tees<span>Chart-print and ticker-inspired tees for every market condition.</span></span>
+        <span class="book-qty">12 items</span><span class="arrow">→</span>
+      </a>
+      <a class="book-row" href="https://customartnclothes.printify.me" target="_blank" rel="noopener">
+        <span class="book-sym">HDY</span>
+        <span class="book-name">Hoodies<span>Stay warm during after-hours analysis. Heavyweight fleece cuts.</span></span>
+        <span class="book-qty">8 items</span><span class="arrow">→</span>
+      </a>
+      <a class="book-row" href="https://customartnclothes.printify.me" target="_blank" rel="noopener">
+        <span class="book-sym">CAP</span>
+        <span class="book-name">Caps &amp; Hats<span>Structured fits, embroidered logos and market-inspired patches.</span></span>
+        <span class="book-qty">10 items</span><span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label">Featured pieces</div><h2>Shop all</h2></div>
+      <a href="https://customartnclothes.printify.me" target="_blank" rel="noopener">New arrivals</a>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap about">
+    <div>
+      <div class="label" style="color:var(--up)">Our story</div>
+      <h2>BUILT FOR<br>THE <em>Bold</em><br>TRADERS</h2>
+      <p>Born from a retail investor's love for the market. Designed by someone like you, for you.</p>
+      <a class="btn" href="https://customartnclothes.printify.me" target="_blank" rel="noopener">Shop the collection</a>
+    </div>
+    <div class="stats">
+      <div><b>100%</b><span class="label">Customer satisfaction</span></div>
+      <div><b>1K+</b><span class="label">Followers</span></div>
+      <div><b>10+</b><span class="label">Designs</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block news" id="contact" style="border-bottom:0">
+  <div class="wrap">
+    <div class="label" style="color:var(--up)">Stay in the trade</div>
+    <h2>GET EARLY ACCESS<br>TO NEW ARRIVALS</h2>
+    <p>Be first to see new collections.</p>
+    <form class="form" id="form">
+      <input id="email" type="email" placeholder="your@email.com" aria-label="Email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <div id="msg" role="status"></div>
+  </div>
+</section>
+</main>
+
+<footer style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="f-top">
+      <div><a class="logo" href="#top" style="font-size:24px">TATTEDTRADING</a><p>Market-inspired streetwear for traders who wear their conviction.</p></div>
+      <div><h4 class="label">Shop</h4><ul><li><a href="https://customartnclothes.printify.me" target="_blank" rel="noopener">New arrivals</a></li><li><a href="https://customartnclothes.printify.me" target="_blank" rel="noopener">Graphic tees</a></li><li><a href="https://customartnclothes.printify.me" target="_blank" rel="noopener">Hoodies</a></li><li><a href="https://customartnclothes.printify.me" target="_blank" rel="noopener">Caps &amp; hats</a></li></ul></div>
+      <div><h4 class="label">Support</h4><ul><li><a href="#">Sizing guide</a></li><li><a href="#">Shipping info</a></li><li><a href="#">Returns</a></li><li><a href="#">FAQ</a></li></ul></div>
+      <div><h4 class="label">Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#">Instagram</a></li><li><a href="#">X</a></li><li><a href="#contact">Contact us</a></li></ul></div>
+    </div>
+    <div class="f-bot">© 2026 TATTEDTRADING.COM. ALL RIGHTS RESERVED.</div>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
