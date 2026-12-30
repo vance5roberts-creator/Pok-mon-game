@@ -22,10 +22,6 @@ WATCHLIST = {
         "start": "2026-08-21",
         "about": "Allient Inc. makes precision motion-control components (motors, servo drives, encoders) for industrial, vehicle, aerospace/defense, and medical equipment.",
     },
-    "INOD": {
-        "start": "2026-08-28",
-        "about": "Innodata is a data-engineering company that prepares, annotates, and curates training data enterprises and big tech use to build and deploy AI models.",
-    },
     "NXT": {
         "start": "2026-09-02",
         "about": "Nextracker (rebranding as Nextpower) makes solar tracker hardware and control software for utility-scale solar power plants.",
@@ -50,7 +46,6 @@ BLENDED_ABOUT = "Simple average of the active ticker calls above — not sector-
 
 COLORS = {
     "ALNT": "#f5c842",
-    "INOD": "#1baf7a",
     "NXT": "#ff5c1a",
     "CW": "#3aa0ff",
     "RRX": "#c65bd6",
