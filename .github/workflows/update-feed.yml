@@ -1,9 +1,8 @@
-name: Update watchlist data
+name: Update feed data
 
 on:
   schedule:
-    # ~4:30pm US/Eastern on weekdays, after the market close (21:30 UTC during EDT, 21:30 UTC is 4:30pm EDT / 5:30pm EST — close enough year-round for daily EOD data).
-    - cron: "30 21 * * 1-5"
+    - cron: "17 */6 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -22,16 +21,16 @@ jobs:
           python-version: "3.12"
 
       - name: Run updater
-        run: python scripts/update_watchlist.py
+        run: python scripts/update_feed.py
 
       - name: Commit changes if any
         run: |
           git config user.name "catalyst-flow-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/watchlist.json
+          git add data/feed.json
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "Update watchlist data"
+            git commit -m "Update feed data"
             git push
           fi
